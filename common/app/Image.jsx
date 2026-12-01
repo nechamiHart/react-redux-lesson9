@@ -1,3 +1,4 @@
+import { useSelector } from "react-redux"
 export default function Image({link, englishAlt, hebrewAlt}) {
     const {language,theme,fontSize} = useSelector((store)=>store.settings)
 

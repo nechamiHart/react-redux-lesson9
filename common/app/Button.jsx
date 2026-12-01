@@ -1,3 +1,5 @@
+import { useSelector } from "react-redux"
+
 export default function Button ({englishText, hebrewText, onClick}) {
     const {language,theme,fontSize} = useSelector((store)=>store.settings)
     return(<>
