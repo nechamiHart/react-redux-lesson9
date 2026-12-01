@@ -1,16 +1,19 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import Settings from './settings/Settings.jsx'
-import './App.css'
+import Settings from '../settings/Settings.jsx'
+import '../css/App.css'
+import Button from '../common/app/Button.jsx'
+import List from '../common/app/List.jsx'
+import Image from '../common/app/Image.jsx'
+
 
 function App() {
 
   return (
-    <>
+    <div className="app-container">
     <Settings/>
-    </>
+    <Button englishText="Click me" hebrewText="לחץ עלי" onClick={() => {}} />
+    <Image link={"./02.jpg"} englishAlt="ballon" hebrewAlt="תמונה של בלון" />
+    <List englishItems={['Item 1', 'Item 2']} hebrewItems={['פריט 1', 'פריט 2']} />
+    </div>
   )
 }
 

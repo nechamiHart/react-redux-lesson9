@@ -1,0 +1,20 @@
+.app-list {
+  margin: 0;
+  padding-inline-start: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: color 0.2s ease;
+}
+
+.app-list--light {
+  color: #111827;
+}
+
+.app-list--dark {
+  color: #f9fafb;
+}
+
+.app-list__item {
+  line-height: 1.4;
+}

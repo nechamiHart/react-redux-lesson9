@@ -1,0 +1,42 @@
+.settings-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  background-color: rgba(127, 127, 127, 0.06);
+}
+
+.settings-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.settings-btn {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #8c959f;
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 14px;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.settings-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.settings-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.settings-font-value {
+  min-width: 44px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+}
