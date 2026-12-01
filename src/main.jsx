@@ -5,7 +5,7 @@ import App from './App.jsx'
 import SettingContextProvider from './context/SettingContext.jsx'
 
 createRoot(document.getElementById('root')).render(
-  <SettingContextProvider>
+  <Provider store={store}>
     <App />
-  </SettingContextProvider>
+    </Provider>
 )
