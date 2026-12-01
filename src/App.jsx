@@ -6,11 +6,14 @@ import Image from '../common/app/Image.jsx'
 
 
 function App() {
+  function handleButtonClick() {
+    console.log("הכפתור ב-App נלחץ!");
+  }
 
   return (
     <div className="app-container">
     <Settings/>
-    <Button englishText="Click me" hebrewText="לחץ עלי" onClick={() => {}} />
+    <Button englishText="Click me" hebrewText="לחץ עלי" onClick={handleButtonClick} />
     <Image link={"./02.jpg"} englishAlt="ballon" hebrewAlt="תמונה של בלון" />
     <List englishItems={['Item 1', 'Item 2']} hebrewItems={['פריט 1', 'פריט 2']} />
     </div>
